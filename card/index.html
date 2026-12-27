@@ -3,93 +3,82 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0E2A47">
-  <meta name="description" content="A digital business card from Leveltrue.">
+  <meta name="theme-color" content="#081D32">
+  <meta name="description" content="Harrison Nwaonicha — Founder at Leveltrue.">
   <title>Harrison Nwaonicha | Leveltrue</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <!-- QRCode.js creates the QR locally in the browser; no QR image API or backend is used. -->
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
-  <main class="page-shell">
-    <article class="profile-card" aria-label="Digital business card">
-      <header class="hero">
-        <div class="hero-topline">
-          <span class="brand-mark" id="brand-mark">L</span>
-          <span class="brand-name" id="brand-name">LEVELTRUE</span>
-          <span class="verified-mark" aria-label="Professional profile">✦</span>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <main class="site-wrap">
+    <div class="topbar">
+      <a class="wordmark" href="#" aria-label="Leveltrue home"><span class="wordmark-symbol">L</span><span id="top-brand">LEVELTRUE</span></a>
+      <span class="topbar-label"><i></i> DIGITAL IDENTITY</span>
+    </div>
+
+    <article class="business-card">
+      <section class="hero">
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-grid"></div><div class="art-ring ring-a"></div><div class="art-ring ring-b"></div>
+          <div class="art-sheen"></div><span class="art-index">LT / 001</span>
         </div>
-        <div class="hero-content">
-          <div class="avatar-wrap">
-            <img id="profile-photo" class="avatar" src="assets/photo-placeholder.svg" alt="Profile photo">
-            <span class="avatar-ring"></span>
+        <div class="hero-meta"><span class="eyebrow">A BETTER WAY TO CONNECT</span><span class="hero-line"></span></div>
+        <div class="hero-main">
+          <div class="portrait-frame">
+            <img id="profile-photo" src="assets/photo-placeholder.svg" alt="Profile portrait">
+            <span class="portrait-corner"></span>
           </div>
           <div class="identity">
-            <p class="eyebrow" id="business-label">FOUNDER · LEVELTRUE</p>
-            <h1 id="person-name">Harrison Nwaonicha</h1>
+            <p class="identity-role" id="business-label">FOUNDER / LEVELTRUE</p>
+            <h1 id="person-name">Harrison<br>Nwaonicha<span class="name-period">.</span></h1>
             <p class="job-title" id="job-title">Founder</p>
-            <p class="tagline" id="tagline">Checked properly.</p>
+            <p class="tagline"><span class="tagline-rule"></span><span id="tagline">Checked properly.</span></p>
           </div>
         </div>
-        <div class="hero-orb orb-one"></div>
-        <div class="hero-orb orb-two"></div>
-      </header>
+        <div class="hero-bottom"><span>PERSONAL DIGITAL CARD</span><span class="hero-bottom-right">01 <b>—</b> 04</span></div>
+      </section>
 
-      <section class="content">
-        <div class="primary-actions" aria-label="Contact actions">
-          <a class="action-button primary" id="save-contact" href="#">
-            <span class="action-icon">↓</span><span>Save contact</span>
-          </a>
-          <button class="action-button secondary" id="share-card" type="button">
-            <span class="action-icon">↗</span><span>Share card</span>
-          </button>
+      <section class="body-content">
+        <div class="intro-row">
+          <div><span class="micro-label">YOUR NEXT CONNECTION STARTS HERE</span><h2>Let's make<br><em>something happen.</em></h2></div>
+          <p class="intro-copy">One place for my details, services and the easiest ways to get in touch.</p>
         </div>
 
-        <section class="section contact-section" aria-labelledby="contact-heading">
-          <div class="section-heading">
-            <div><p class="section-kicker">LET'S CONNECT</p><h2 id="contact-heading">Get in touch</h2></div>
-            <span class="heading-dot"></span>
-          </div>
+        <div class="action-row">
+          <a class="button button-primary" id="save-contact" href="#"><span class="button-icon">↓</span> Save contact <span class="button-arrow">↗</span></a>
+          <button class="button button-outline" id="share-card" type="button"><span class="button-icon">↗</span> Share profile</button>
+        </div>
+
+        <section class="content-section contact-section">
+          <div class="section-head"><div><span class="micro-label">01 / CONNECTION</span><h3>Get in touch</h3></div><span class="section-aside">DIRECT CONTACT</span></div>
           <div class="contact-grid" id="contact-links"></div>
         </section>
 
-        <section class="section services-section" aria-labelledby="services-heading">
-          <div class="section-heading">
-            <div><p class="section-kicker">WHAT I DO</p><h2 id="services-heading">Services</h2></div>
-            <span class="section-note">Available to help</span>
-          </div>
-          <div class="services-list" id="services-list"></div>
+        <section class="content-section services-section">
+          <div class="section-head"><div><span class="micro-label">02 / CAPABILITIES</span><h3>What I can do</h3></div><span class="section-aside">SELECTED SERVICES</span></div>
+          <div id="services-list" class="services-list"></div>
         </section>
 
-        <section class="section links-section" aria-labelledby="links-heading">
-          <div class="section-heading">
-            <div><p class="section-kicker">FIND ME ONLINE</p><h2 id="links-heading">Explore</h2></div>
-          </div>
-          <div class="social-links" id="social-links"></div>
+        <section class="content-section social-section">
+          <div class="section-head"><div><span class="micro-label">03 / ELSEWHERE</span><h3>Find me online</h3></div></div>
+          <div class="social-grid" id="social-links"></div>
         </section>
 
-        <section class="qr-panel" aria-labelledby="qr-heading">
-          <div class="qr-copy">
-            <p class="section-kicker">ONE SCAN AWAY</p>
-            <h2 id="qr-heading">Keep my details close.</h2>
-            <p>Scan this code to open my digital card on your phone.</p>
-            <button class="text-button" id="download-qr" type="button">Download QR code <span>↓</span></button>
-          </div>
-          <div class="qr-frame"><div id="qrcode" aria-label="QR code for this digital card"></div><p id="qr-status">Your card link</p></div>
+        <section class="qr-section">
+          <div class="qr-text"><span class="micro-label">04 / TAKE IT WITH YOU</span><h3>Keep this<br><em>connection.</em></h3><p>Scan the code to open this profile instantly on your phone.</p><button class="qr-download" id="download-qr" type="button">Download QR code <span>↗</span></button></div>
+          <div class="qr-card"><div id="qrcode"></div><span id="qr-status">SCAN TO CONNECT</span><div class="qr-corner"></div></div>
         </section>
         <p class="share-status" id="share-status" role="status" aria-live="polite"></p>
       </section>
 
-      <footer class="footer">
-        <span>Made with care by <strong id="footer-brand">Leveltrue</strong></span>
-        <span class="footer-dot">·</span><span>Digital identity, made simple.</span>
-      </footer>
+      <footer class="footer"><span class="footer-brand"><span class="footer-symbol">L</span><b id="footer-brand">LEVELTRUE</b></span><span>CHECKED PROPERLY.</span><span class="footer-year">DIGITAL CARD / 2026</span></footer>
     </article>
-    <p class="page-caption">A smarter way to make a lasting first impression.</p>
+    <p class="outside-note">A considered first impression. Wherever business takes you.</p>
   </main>
 </body>
 </html>
