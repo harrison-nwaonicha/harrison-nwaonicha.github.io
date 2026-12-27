@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0E2A47">
+  <meta name="description" content="A digital business card from Leveltrue.">
+  <title>Harrison Nwaonicha | Leveltrue</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- QRCode.js creates the QR locally in the browser; no QR image API or backend is used. -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="page-shell">
+    <article class="profile-card" aria-label="Digital business card">
+      <header class="hero">
+        <div class="hero-topline">
+          <span class="brand-mark" id="brand-mark">L</span>
+          <span class="brand-name" id="brand-name">LEVELTRUE</span>
+          <span class="verified-mark" aria-label="Professional profile">✦</span>
+        </div>
+        <div class="hero-content">
+          <div class="avatar-wrap">
+            <img id="profile-photo" class="avatar" src="assets/photo-placeholder.svg" alt="Profile photo">
+            <span class="avatar-ring"></span>
+          </div>
+          <div class="identity">
+            <p class="eyebrow" id="business-label">FOUNDER · LEVELTRUE</p>
+            <h1 id="person-name">Harrison Nwaonicha</h1>
+            <p class="job-title" id="job-title">Founder</p>
+            <p class="tagline" id="tagline">Checked properly.</p>
+          </div>
+        </div>
+        <div class="hero-orb orb-one"></div>
+        <div class="hero-orb orb-two"></div>
+      </header>
+
+      <section class="content">
+        <div class="primary-actions" aria-label="Contact actions">
+          <a class="action-button primary" id="save-contact" href="#">
+            <span class="action-icon">↓</span><span>Save contact</span>
+          </a>
+          <button class="action-button secondary" id="share-card" type="button">
+            <span class="action-icon">↗</span><span>Share card</span>
+          </button>
+        </div>
+
+        <section class="section contact-section" aria-labelledby="contact-heading">
+          <div class="section-heading">
+            <div><p class="section-kicker">LET'S CONNECT</p><h2 id="contact-heading">Get in touch</h2></div>
+            <span class="heading-dot"></span>
+          </div>
+          <div class="contact-grid" id="contact-links"></div>
+        </section>
+
+        <section class="section services-section" aria-labelledby="services-heading">
+          <div class="section-heading">
+            <div><p class="section-kicker">WHAT I DO</p><h2 id="services-heading">Services</h2></div>
+            <span class="section-note">Available to help</span>
+          </div>
+          <div class="services-list" id="services-list"></div>
+        </section>
+
+        <section class="section links-section" aria-labelledby="links-heading">
+          <div class="section-heading">
+            <div><p class="section-kicker">FIND ME ONLINE</p><h2 id="links-heading">Explore</h2></div>
+          </div>
+          <div class="social-links" id="social-links"></div>
+        </section>
+
+        <section class="qr-panel" aria-labelledby="qr-heading">
+          <div class="qr-copy">
+            <p class="section-kicker">ONE SCAN AWAY</p>
+            <h2 id="qr-heading">Keep my details close.</h2>
+            <p>Scan this code to open my digital card on your phone.</p>
+            <button class="text-button" id="download-qr" type="button">Download QR code <span>↓</span></button>
+          </div>
+          <div class="qr-frame"><div id="qrcode" aria-label="QR code for this digital card"></div><p id="qr-status">Your card link</p></div>
+        </section>
+        <p class="share-status" id="share-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <footer class="footer">
+        <span>Made with care by <strong id="footer-brand">Leveltrue</strong></span>
+        <span class="footer-dot">·</span><span>Digital identity, made simple.</span>
+      </footer>
+    </article>
+    <p class="page-caption">A smarter way to make a lasting first impression.</p>
+  </main>
+</body>
+</html>
